@@ -38,7 +38,7 @@ function goToStep3() {
 function finalStep() {
     document.getElementById('step3').classList.remove('active');
     document.querySelector('.final-message').style.display = 'block';
-    document.querySelector('.facebook-btn').style.display = 'inline-block';
+    document.querySelector('.wa.me-btn').style.display = 'inline-block';
     triggerConfetti();
     
     // Additional confetti for the final celebration
@@ -53,4 +53,5 @@ function triggerConfetti() {
         spread: 70,
         origin: { y: 0.6 }
     });
+
 }
